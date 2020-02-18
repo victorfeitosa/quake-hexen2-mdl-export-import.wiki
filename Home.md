@@ -2,7 +2,7 @@
 Hexen II MDL Importer/Exporter for Blender 2.8+
 
 # Download
-[Latest version](https://github.com/victorfeitosa/quake-hexen2-mdl-export-import/archive/master.zip)
+[Latest version](https://mega.nz/#!PVdkiazA)
 
 # About
 ![Importer in action](https://github.com/victorfeitosa/quake-hexen2-mdl-export-import/blob/master/screenshot.png)
